@@ -1,0 +1,7 @@
+resource,type,severity,finding,evidence
+i-0abc1234567890001,EC2,HIGH,Very low average CPU utilization,7-day average CPU: 2.5%
+i-0abc1234567890002,EC2,HIGH,Very low average CPU utilization,7-day average CPU: 3.2%
+i-0abc1234567890004,EC2,REVIEW,CPU metrics unavailable,Insufficient CloudWatch data; utilization unknown
+vol-001,EBS,HIGH,Unattached EBS volume,Volume size: 30 GB
+snap-001,SNAPSHOT,REVIEW,Snapshot older than 30 days,Snapshot age: 45 days
+203.0.113.10,ELASTIC_IP,HIGH,Unassociated Elastic IP,Address is not associated with an instance

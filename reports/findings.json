@@ -1,0 +1,44 @@
+[
+    {
+        "resource": "i-0abc1234567890001",
+        "type": "EC2",
+        "severity": "HIGH",
+        "finding": "Very low average CPU utilization",
+        "evidence": "7-day average CPU: 2.5%"
+    },
+    {
+        "resource": "i-0abc1234567890002",
+        "type": "EC2",
+        "severity": "HIGH",
+        "finding": "Very low average CPU utilization",
+        "evidence": "7-day average CPU: 3.2%"
+    },
+    {
+        "resource": "i-0abc1234567890004",
+        "type": "EC2",
+        "severity": "REVIEW",
+        "finding": "CPU metrics unavailable",
+        "evidence": "Insufficient CloudWatch data; utilization unknown"
+    },
+    {
+        "resource": "vol-001",
+        "type": "EBS",
+        "severity": "HIGH",
+        "finding": "Unattached EBS volume",
+        "evidence": "Volume size: 30 GB"
+    },
+    {
+        "resource": "snap-001",
+        "type": "SNAPSHOT",
+        "severity": "REVIEW",
+        "finding": "Snapshot older than 30 days",
+        "evidence": "Snapshot age: 45 days"
+    },
+    {
+        "resource": "203.0.113.10",
+        "type": "ELASTIC_IP",
+        "severity": "HIGH",
+        "finding": "Unassociated Elastic IP",
+        "evidence": "Address is not associated with an instance"
+    }
+]

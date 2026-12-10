@@ -1,0 +1,88 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>AWS Cost Guard Report</title>
+        <style>
+            body { font-family: Arial; margin: 35px; background: #f4f6f8; }
+            h1 { color: #172b4d; }
+            .notice { background: #fff3cd; padding: 12px; }
+            .summary { background: white; padding: 20px; margin: 20px 0; }
+            table { width: 100%; border-collapse: collapse; background: white; }
+            th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+            th { background: #172b4d; color: white; }
+        </style>
+    </head>
+    <body>
+        <h1>AWS Cost Guard</h1>
+        <div class="notice">
+            DEMO REPORT — Generated from simulated sample inventory.
+            This is not a live AWS account scan or actual savings estimate.
+        </div>
+        <div class="summary">
+            <h2>Findings detected: 6</h2>
+            <p>Region: us-east-1</p>
+            <p>Scan time: 2026-12-10T08:00:00+00:00</p>
+        </div>
+        <table>
+            <tr>
+                <th>Resource</th>
+                <th>Type</th>
+                <th>Severity</th>
+                <th>Finding</th>
+                <th>Evidence</th>
+            </tr>
+            
+        <tr>
+            <td>i-0abc1234567890001</td>
+            <td>EC2</td>
+            <td>HIGH</td>
+            <td>Very low average CPU utilization</td>
+            <td>7-day average CPU: 2.5%</td>
+        </tr>
+        
+        <tr>
+            <td>i-0abc1234567890002</td>
+            <td>EC2</td>
+            <td>HIGH</td>
+            <td>Very low average CPU utilization</td>
+            <td>7-day average CPU: 3.2%</td>
+        </tr>
+        
+        <tr>
+            <td>i-0abc1234567890004</td>
+            <td>EC2</td>
+            <td>REVIEW</td>
+            <td>CPU metrics unavailable</td>
+            <td>Insufficient CloudWatch data; utilization unknown</td>
+        </tr>
+        
+        <tr>
+            <td>vol-001</td>
+            <td>EBS</td>
+            <td>HIGH</td>
+            <td>Unattached EBS volume</td>
+            <td>Volume size: 30 GB</td>
+        </tr>
+        
+        <tr>
+            <td>snap-001</td>
+            <td>SNAPSHOT</td>
+            <td>REVIEW</td>
+            <td>Snapshot older than 30 days</td>
+            <td>Snapshot age: 45 days</td>
+        </tr>
+        
+        <tr>
+            <td>203.0.113.10</td>
+            <td>ELASTIC_IP</td>
+            <td>HIGH</td>
+            <td>Unassociated Elastic IP</td>
+            <td>Address is not associated with an instance</td>
+        </tr>
+        
+        </table>
+    </body>
+    </html>
+    

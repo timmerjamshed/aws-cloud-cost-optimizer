@@ -1,0 +1,83 @@
+{
+  "scan_time": "2026-12-10T08:00:00+00:00",
+  "region": "us-east-1",
+  "ec2": [
+    {
+      "id": "i-0abc1234567890001",
+      "type": "t3.micro",
+      "state": "running",
+      "avg_cpu_7d": 2.5
+    },
+    {
+      "id": "i-0abc1234567890002",
+      "type": "t3.small",
+      "state": "running",
+      "avg_cpu_7d": 3.2
+    },
+    {
+      "id": "i-0abc1234567890003",
+      "type": "t3.medium",
+      "state": "stopped",
+      "avg_cpu_7d": null
+    },
+    {
+      "id": "i-0abc1234567890004",
+      "type": "t3.large",
+      "state": "running",
+      "avg_cpu_7d": null
+    }
+  ],
+  "ebs_volumes": [
+    {
+      "id": "vol-001",
+      "size_gb": 30,
+      "state": "available",
+      "attachments": 0
+    },
+    {
+      "id": "vol-002",
+      "size_gb": 50,
+      "state": "in-use",
+      "attachments": 1
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "snap-001",
+      "age_days": 45,
+      "volume_size_gb": 30
+    },
+    {
+      "id": "snap-002",
+      "age_days": 5,
+      "volume_size_gb": 50
+    }
+  ],
+  "elastic_ips": [
+    {
+      "public_ip": "203.0.113.10",
+      "associated": false
+    },
+    {
+      "public_ip": "203.0.113.11",
+      "associated": true
+    }
+  ],
+  "s3_buckets": [
+    {
+      "name": "demo-application-data",
+      "versioning": "Enabled"
+    },
+    {
+      "name": "demo-backup-data",
+      "versioning": "Disabled"
+    }
+  ],
+  "rds_instances": [
+    {
+      "id": "demo-database",
+      "class": "db.t3.micro",
+      "status": "available"
+    }
+  ]
+}
